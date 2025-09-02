@@ -3,17 +3,17 @@ body {
     background: gray;
 }
 
-.allContent{
+.all-content{
     color: white;
     font-family: arial;   
-    margin: 20px;
     text-align: center;
+    display: grid;
+    height: 100dvh;
 }
 
 header{
     background: purple;
     border-radius: 10px;
-    height: 3em;
     margin: 10px;
 }
 
@@ -41,7 +41,6 @@ header{
 aside {
     background: teal;
     border-radius: 10px;
-    /* height: 3em; */
     margin: 10px;
     align-content: center;
 }
@@ -52,13 +51,12 @@ aside {
 footer {
     background: orange;
     border-radius: 10px;
-    height: 3em;
     margin: 10px;
     bottom: 0;
 }
 
 @media  (min-width: 992px) {
-   .main-content {
+    .main-content {
     grid-template-columns: 25% 1fr 25%;
     grid-template-rows: 1fr;
 }
