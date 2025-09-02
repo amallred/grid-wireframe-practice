@@ -1,12 +1,15 @@
 @import url(./reset.css);
-
-body{
+body {
     background: gray;
+}
+
+.allContent{
     color: white;
     font-family: arial;   
-    margin: 5px;
+    margin: 20px;
     text-align: center;
 }
+
 header{
     background: purple;
     border-radius: 10px;
@@ -17,6 +20,7 @@ header{
 .main-content{
     display: grid;
     grid-template-rows: 1fr 4fr 1fr;
+    height: 80vh;
 }
 
 .content{
@@ -37,7 +41,7 @@ header{
 aside {
     background: teal;
     border-radius: 10px;
-    height: 3em;
+    /* height: 3em; */
     margin: 10px;
     align-content: center;
 }
@@ -50,4 +54,23 @@ footer {
     border-radius: 10px;
     height: 3em;
     margin: 10px;
+    bottom: 0;
+}
+
+@media  (min-width: 992px) {
+   .main-content {
+    grid-template-columns: 25% 1fr 25%;
+    grid-template-rows: 1fr;
+}
+
+.content {
+    grid-template-rows: 1fr 1fr;
+    grid-template-columns: repeat(3, 1fr);    
+}
+
+.column {
+    align-self: stretch;
+    grid-row-start: 2;
+}
+
 }
